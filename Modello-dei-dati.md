@@ -1,0 +1,1 @@
+![Modello dei dati](https://raw.githubusercontent.com/IngSW-unipv/Progetto-L20/master/img/modello-dati.png)
