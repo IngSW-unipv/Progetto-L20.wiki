@@ -1,1 +1,2 @@
-Descrizione dell'architettura del progetto.
+La piattaforma verrà realizzata implementando un'architettura MVC, Model-View-Controller.\
+Il modello (Model) rappresenta un'astrazione del dominio applicativo e dei suoi dati, nonché delle operazioni che li manipolano. Queste vengono innescate dall'interazione dell'utente con la vista (View), che gestisce inoltre la presentazione dei dati, intercettata dal controllore (Controller), che si occupa di gestire gli eventi esterni e restituire all'utente, in seguito, la vista popolata del modello modificato.
