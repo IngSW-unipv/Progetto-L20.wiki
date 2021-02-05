@@ -1,1 +1,1 @@
-![Modello di dominio](https://raw.githubusercontent.com/IngSW-unipv/Progetto-L20/master/img/modello-dominio.png)
+![Modello di dominio]()
