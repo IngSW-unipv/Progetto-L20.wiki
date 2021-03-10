@@ -1,0 +1,1 @@
+![Diagramma delle Classi](https://raw.githubusercontent.com/IngSW-unipv/Progetto-L20/master/img/DiagrammaClassi.PNG)
