@@ -7,3 +7,4 @@
 - [[Modello di dominio]]
 - [[Architettura]] 
 - [[Modello dei dati]]
+- [[Diagramma delle Classi]]
